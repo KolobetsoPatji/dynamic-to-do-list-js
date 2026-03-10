@@ -27,7 +27,7 @@ document.addEventListener("DOMContentLoaded", function () {
         removeButton.textContent = "Remove";
         removeButton.className = "remove-btn";
 
-        // Remove task when burron is clicked
+        // Remove task when button is clicked
         removeButton.onclick = function () {
             taskList.removeChild(li);
         };
@@ -42,7 +42,7 @@ document.addEventListener("DOMContentLoaded", function () {
         taskInput.value = "";
     }
 
-    //Add task when button is clicked
+    // Add task when button is clicked
     addButton.addEventListener("click", addTask);
 
     // add task when Enter key is pressed
